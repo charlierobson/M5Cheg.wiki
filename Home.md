@@ -1,6 +1,6 @@
 Misc info dump
 
-#### generating MAME projects for VS
+#### Generating MAME projects for VS
 
 See [here](https://wiki.mamedev.org/index.php/Building_MAME_using_Microsoft_Visual_Studio_compilers) for basic info.
 
